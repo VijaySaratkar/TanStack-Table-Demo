@@ -1,0 +1,122 @@
+.table-container {
+  width: 100vw;
+  max-width: 100vw;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 2rem 0;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.responsive-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.responsive-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.responsive-table th,
+.responsive-table td {
+  padding: 12px 8px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.responsive-table th {
+  font-weight: 600;
+  font-size: 14px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.responsive-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+/* Column width specifications */
+/* Columns 1, 2, 3: 10% each */
+.responsive-table th.col-1,
+.responsive-table td.col-1 {
+  width: 10%;
+}
+
+.responsive-table th.col-2,
+.responsive-table td.col-2 {
+  width: 10%;
+}
+
+.responsive-table th.col-3,
+.responsive-table td.col-3 {
+  width: 10%;
+}
+
+/* Columns 4, 5, 6, 7, 8: 8% each (40% total / 5 columns = 8% each) */
+.responsive-table th.col-4,
+.responsive-table td.col-4 {
+  width: 8%;
+}
+
+.responsive-table th.col-5,
+.responsive-table td.col-5 {
+  width: 8%;
+}
+
+.responsive-table th.col-6,
+.responsive-table td.col-6 {
+  width: 8%;
+}
+
+.responsive-table th.col-7,
+.responsive-table td.col-7 {
+  width: 8%;
+}
+
+.responsive-table th.col-8,
+.responsive-table td.col-8 {
+  width: 8%;
+}
+
+/* Columns 9, 10: 15% each */
+.responsive-table th.col-9,
+.responsive-table td.col-9 {
+  width: 15%;
+}
+
+.responsive-table th.col-10,
+.responsive-table td.col-10 {
+  width: 15%;
+}
+
+/* Ensure table takes full width and prevents horizontal scroll */
+@media (max-width: 768px) {
+  .table-container {
+    margin: 1rem 0;
+  }
+  
+  .responsive-table th,
+  .responsive-table td {
+    padding: 8px 4px;
+    font-size: 12px;
+  }
+}
+
+/* Additional responsive adjustments */
+@media (max-width: 480px) {
+  .responsive-table th,
+  .responsive-table td {
+    padding: 6px 2px;
+    font-size: 11px;
+  }
+}
